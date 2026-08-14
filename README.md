@@ -4,6 +4,8 @@ A RAG (Retrieval-Augmented Generation) chatbot -- upload a PDF and ask
 questions about it. The bot retrieves the most relevant chunks from your
 document and uses an LLM (via Groq) to generate a grounded answer.
 
+🔗 **Live Demo:** https://docuchat-ai-ivrlfyg9ermtwvcdfrtddt.streamlit.app/
+
 ## How it works
 
 1. **Ingest** -- PDF is loaded, split into overlapping chunks, converted
