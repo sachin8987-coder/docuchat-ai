@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+faiss_index/
+.streamlit/secrets.toml
+sample.pdf
+venv/
+.env

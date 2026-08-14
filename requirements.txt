@@ -1,0 +1,7 @@
+streamlit
+langchain-core
+langchain-community
+langchain-groq
+faiss-cpu
+fastembed
+pypdf
